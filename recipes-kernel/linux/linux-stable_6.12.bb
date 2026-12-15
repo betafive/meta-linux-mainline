@@ -2,6 +2,6 @@
 # SPDX-License-Identifier: CC0-1.0
 LINUX_VMAJOR = "6"
 LINUX_VMINOR = "12"
-LINUX_VPATCH = "121"
-SRCREV = "9d1a0a88d90ae4f45ec1a123b0a20ffd35ae54e4"
+LINUX_VPATCH = "122"
+SRCREV = "d55bde4653692400e0cbb40c5400b295da34bf82"
 require linux-stable.inc
