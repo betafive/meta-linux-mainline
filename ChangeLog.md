@@ -18,6 +18,12 @@ and autobuild scripts) will not be documented in this file.
 
 For a detailed list of all changes consult the git log.
 
+## 2027-01
+
+* The linux-mainline recipe now uses `~rc` instead of `-rc` in `PV` for release
+  candidates (e.g. `7.4~rc6`), so they sort before the final release. The first
+  update after this change is reported as a version going backwards.
+
 ## 2026-09
 
 * Added support for Yocto Project 6.1 "blacksail".
